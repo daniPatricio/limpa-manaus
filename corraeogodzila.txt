@@ -1,5 +1,0 @@
-<<<<<<< HEAD
-tananan
-=======
-mais conflitooo
->>>>>>> freature/ola
